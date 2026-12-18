@@ -38,7 +38,7 @@
 }
 
 @utility container{
-    @apply mx-auto px-4;
+    @apply mx-auto px-4 max-[328px]:px-3;
 }
 
 @utility headfootbut{
