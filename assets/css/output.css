@@ -15,7 +15,9 @@
     --text-lg--line-height: calc(1.75 / 1.125);
     --text-2xl: 1.5rem;
     --text-2xl--line-height: calc(2 / 1.5);
+    --font-weight-normal: 400;
     --font-weight-semibold: 600;
+    --font-weight-bold: 700;
     --radius-xl: 0.75rem;
     --default-transition-duration: 150ms;
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
@@ -23,7 +25,10 @@
     --default-mono-font-family: var(--font-mono);
     --color-background: #FAF7F2;
     --color-borders: #E3DCD0;
+    --color-text-primary: #1F1B18;
+    --color-text-secondary: #5C554E;
     --color-primary: #B3321F;
+    --color-dark-card: #1F1B18;
     --font-primary: "Playfair Display", serif;
     --font-arabic: "IBM Plex Sans Arabic", sans-serif;
   }
@@ -212,6 +217,9 @@
       padding-inline: calc(var(--spacing) * 3);
     }
   }
+  .ml-0 {
+    margin-left: 0px;
+  }
   .bages-title {
     display: block;
     cursor: pointer;
@@ -254,14 +262,32 @@
       scale: var(--tw-scale-x) var(--tw-scale-y);
     }
   }
+  .block {
+    display: block;
+  }
   .flex {
     display: flex;
   }
   .hidden {
     display: none;
   }
+  .inline {
+    display: inline;
+  }
+  .inline-block {
+    display: inline-block;
+  }
   .table {
     display: table;
+  }
+  .w-1 {
+    width: var(--spacing);
+  }
+  .w-1\/2 {
+    width: calc(1 / 2 * 100%);
+  }
+  .w-fit {
+    width: fit-content;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -284,6 +310,9 @@
   .gap-8 {
     gap: calc(var(--spacing) * 8);
   }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
+  }
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
@@ -298,11 +327,35 @@
   .bg-background {
     background-color: var(--color-background);
   }
+  .bg-primary {
+    background-color: var(--color-primary);
+  }
+  .px-8 {
+    padding-inline: calc(var(--spacing) * 8);
+  }
+  .px-\[32px\] {
+    padding-inline: 32px;
+  }
   .py-3 {
     padding-block: calc(var(--spacing) * 3);
   }
   .py-3\.5 {
     padding-block: calc(var(--spacing) * 3.5);
+  }
+  .py-6 {
+    padding-block: calc(var(--spacing) * 6);
+  }
+  .py-\[14px\] {
+    padding-block: 14px;
+  }
+  .py-\[24px\] {
+    padding-block: 24px;
+  }
+  .pt-20 {
+    padding-top: calc(var(--spacing) * 20);
+  }
+  .pt-\[80px\] {
+    padding-top: 80px;
   }
   .font-arabic {
     font-family: var(--font-arabic);
@@ -318,12 +371,50 @@
     font-size: var(--text-base);
     line-height: var(--tw-leading, var(--text-base--line-height));
   }
+  .text-\[20px\] {
+    font-size: 20px;
+  }
+  .text-\[64px\] {
+    font-size: 64px;
+  }
+  .leading-17 {
+    --tw-leading: calc(var(--spacing) * 17);
+    line-height: calc(var(--spacing) * 17);
+  }
+  .leading-17\.5 {
+    --tw-leading: calc(var(--spacing) * 17.5);
+    line-height: calc(var(--spacing) * 17.5);
+  }
+  .leading-\[70px\] {
+    --tw-leading: 70px;
+    line-height: 70px;
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+  .font-normal {
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+  }
   .font-semibold {
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
   }
+  .text-\[\#FFFFFF\] {
+    color: #FFFFFF;
+  }
+  .text-dark-card {
+    color: var(--color-dark-card);
+  }
   .text-primary {
     color: var(--color-primary);
+  }
+  .text-text-primary {
+    color: var(--color-text-primary);
+  }
+  .text-text-secondary {
+    color: var(--color-text-secondary);
   }
   .underline {
     text-decoration-line: underline;
@@ -342,11 +433,13 @@
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
     transition-duration: var(--tw-duration, var(--default-transition-duration));
   }
-  .active\:scale-9:active {
-    --tw-scale-x: 9%;
-    --tw-scale-y: 9%;
-    --tw-scale-z: 9%;
-    scale: var(--tw-scale-x) var(--tw-scale-y);
+  @media (hover: hover) {
+    .hover\:bg-\[\#FFFFFF\]:hover {
+      background-color: #FFFFFF;
+    }
+    .hover\:text-primary:hover {
+      color: var(--color-primary);
+    }
   }
   .active\:scale-93:active {
     --tw-scale-x: 93%;
@@ -423,6 +516,10 @@
   inherits: false;
   initial-value: 1;
 }
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
 @property --tw-font-weight {
   syntax: "*";
   inherits: false;
@@ -442,6 +539,7 @@
       --tw-scale-x: 1;
       --tw-scale-y: 1;
       --tw-scale-z: 1;
+      --tw-leading: initial;
       --tw-font-weight: initial;
       --tw-outline-style: solid;
     }
