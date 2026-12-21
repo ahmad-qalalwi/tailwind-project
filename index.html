@@ -23,12 +23,12 @@
 
 <body class="bg-background">
 
-    <header class="bg-background border-b border-borders fixed  top-0 right-0 left-0">
+    <header class="bg-background border-b border-borders fixed  z-10 top-0 right-0 left-0">
         <div class="container flex justify-between py-3.5 items-center">
 
-            <h2
+            <a href="#"
                 class="max-sm:text-lg font-primary font-semibold text-2xl cursor-pointer active:scale-95 transition-all text-text-primary">
-                Bizza <span class="text-primary">vs</span> Burger</h2>
+                Bizza <span class="text-primary">vs</span> Burger</a>
             <nav class="hidden md:block">
                 <ul class="text-text-primary flex items-center gap-8 font-semibold text-base">
                     <li><a href="#" class="bages-title">Menu</a></li>
@@ -85,12 +85,12 @@
     </header>
 
     <main class="pt-20">
-        <section class="border-b border-borders pb-20.25 max-[749px]:pb-18 max-[530px]:pb-16 max-[400px]:pb-14">
-            <div class="container ml-0 w-1/2 max-[1050px]:w-2/3 max-[460px]:w-4/5">
+        <section class="border-b border-borders pb-20.25 max-lg:pb-10 animate-up ">
+            <div class="container ">
                 <h1
                     class="font-primary font-bold text-[64px] text-text-primary leading-17.5 pt-20 max-[1318px]:text-[50px] max-[1050px]:text-[40px]
     max-[850px]:text-[35px] max-[850px]:leading-12 max-[850px]:pt-13 max-[749px]:text-[28px] max-[749px]:leading-9 max-[460px]:pt-10 ">
-                    Pizza or burger? Why not both, just not<br class="max-[1050px]:hidden"> on the same plate.</h1>
+                    Pizza or burger? Why not <br class="max-[356px]:hidden">both, just not <br> on the same plate.</h1>
                 <p
                     class="font-normal text-[20px] py-6 text-text-secondary max-[1050px]:text-[15px] max-[749px]:text-[12px] max-[460px]:py-4">
                     Fresh to your door, usually in 30-40 min.</p>
@@ -115,18 +115,23 @@
         </section>
 
         <section>
-            <div class="container  pt-20.25">
-<div class=" grid grid-cols-2 gap-x-6.25 ">
-                <div class="bg-surface rounded-2xl">
-                    <img src="./assets/imgs/sec2imgs/main-pizza-photo.webp" alt="main pizza photo" class="w-full rounded-t-2xl" />
+            <div class="container  pt-20.25 max-lg:pt-10 animate-up">
+<div class=" grid grid-cols-2 gap-x-6.25 gap-y-6.25 max-sm:gap-x-4 max-[460px]:grid-cols-1">
+                <div class="group bg-surface rounded-2xl  ">
+                    <a href="#" class="cursor">
+
+                        <div class="overflow-hidden rounded-t-2xl">
+<img src="./assets/imgs/sec2imgs/main-pizza-photo.webp" alt="main pizza photo" class="w-full rounded-t-2xl group-hover:scale-105  duration-200 brightness-70 hover:brightness-100 transition-all" />
+                        </div>
+
                   <div class="flex items-center justify-between">
             <div class="py-6 pl-6">
-                <h2 class="pb-1 font-semibold font-primary text-[36px] text-text-primary">Pizza</h2>
-                    <p class="font-normal text-[16px] text-text-secondary">Hand-stretched dough, baked in our stone oven</p>
+                <h2 class="pb-1 font-semibold font-primary text-4xl text-text-primary max-md:text-[27px] max-sm:text-[22px]">Pizza</h2>
+                    <p class="font-normal text-[16px] text-text-secondary max-md:text-[11px] max-sm:text-[8px]">Hand-stretched dough, baked in our stone oven</p>
             </div>
       
-          <div class="pr-6">
- <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <div class="pr-6 ">
+ <svg class="w-6 h-6 max-md:w-5 max-md:h-5  max-sm:w-4 max-sm:h-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_22_391)">
 <path d="M16.175 13H4V11H16.175L10.575 5.4L12 4L20 12L12 20L10.575 18.6L16.175 13Z" fill="#B3321F"/>
 </g>
@@ -140,20 +145,28 @@
 
                   </div>
                    
+
+                    </a>
+                    
                     
                 </div>
                
                
-                     <div class="bg-surface rounded-2xl">
-                    <img src="./assets/imgs/sec2imgs/main-burger-photo.webp" alt="main burger photo" class="w-full rounded-t-2xl" />
+                     <div class="group bg-surface rounded-2xl ">
+                    <a href="#" class="cursor">
+
+                        <div class="overflow-hidden rounded-t-2xl">
+<img src="./assets/imgs/sec2imgs/main-burger-photo.webp" alt="main pizza photo" class="w-full rounded-t-2xl group-hover:scale-105  duration-200 brightness-80 hover:brightness-100 transition-all" />
+                        </div>
+
                   <div class="flex items-center justify-between">
             <div class="py-6 pl-6">
-                <h2 class="pb-1 font-semibold font-primary text-[36px] text-text-primary">Burgers</h2>
-                    <p class="font-normal text-[16px] text-text-secondary">Seared to order on toasted brioche buns</p>
+                <h2 class="pb-1 font-semibold font-primary text-4xl text-text-primary  max-md:text-[27px] max-sm:text-[22px]">Burgers</h2>
+                    <p class="font-normal text-[16px] text-text-secondary max-md:text-[11px] max-sm:text-[8px]">Seared to order on toasted brioche buns</p>
             </div>
       
           <div class="pr-6">
- <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+ <svg class="w-6 h-6 max-md:w-5 max-md:h-5 max-sm:w-4 max-sm:h-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_22_391)">
 <path d="M16.175 13H4V11H16.175L10.575 5.4L12 4L20 12L12 20L10.575 18.6L16.175 13Z" fill="#B3321F"/>
 </g>
@@ -167,9 +180,11 @@
 
                   </div>
                    
+
+                    </a>
+                    
                     
                 </div>
-               
 
 
             </div>
