@@ -23,11 +23,18 @@
 
 <body class="bg-background">
 
-    <header class="bg-background border-b border-borders fixed  z-10 top-0 right-0 left-0">
-        <div class="container flex justify-between py-3.5 items-center">
+    <header class="bg-background border-b border-borders fixed z-10 top-0 right-0 left-0">
+        <div class="container w-full flex justify-between py-3.5 items-center">
+            <button class="md:hidden active:scale-93 transition-all headfootbut">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 max-[349px]:w-3 max-[349px]:h-3"
+                    viewBox="0 0 448 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path fill="rgb(0, 0, 0)"
+                        d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z" />
+                </svg>
+            </button>
 
             <a href="#"
-                class="max-sm:text-lg font-primary font-semibold text-2xl cursor-pointer active:scale-95 transition-all text-text-primary">
+                class="pl-2 block  font-primary font-semibold text-2xl cursor-pointer active:scale-95 transition-all text-text-primary">
                 Bizza <span class="text-primary">vs</span> Burger</a>
             <nav class="hidden md:block">
                 <ul class="text-text-primary flex items-center gap-8 font-semibold text-base">
@@ -72,13 +79,9 @@
 
                 </a>
             </div>
-            <div class="md:hidden active:scale-93 transition-all">
-                <svg xmlns="http://www.w3.org/2000/svg" height="18" width="13"
-                    viewBox="0 0 448 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
-                    <path fill="rgb(0, 0, 0)"
-                        d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z" />
-                </svg>
-            </div>
+
+
+
 
         </div>
 
@@ -90,12 +93,11 @@
                 <h1
                     class="font-primary font-bold text-[64px] text-text-primary leading-17.5 pt-20 max-[1318px]:text-[50px] max-[1050px]:text-[40px]
     max-[850px]:text-[35px] max-[850px]:leading-12 max-[850px]:pt-13 max-[749px]:text-[28px] max-[749px]:leading-9 max-[460px]:pt-10 ">
-                    Pizza or burger? Why not <br class="max-[356px]:hidden">both, just not <br> on the same plate.</h1>
+                    Pizza or burger? Why <br class="max-[356px]:hidden">not both, just not <br> on the same plate.</h1>
                 <p
                     class="font-normal text-[20px] py-6 text-text-secondary max-[1050px]:text-[15px] max-[749px]:text-[12px] max-[460px]:py-4">
                     Fresh to your door, usually in 30-40 min.</p>
-                <a class="flex items-center gap-2 bg-primary py-3.5 px-8  w-fit text-[#FFFFFF] rounded-xl active:scale-95 transition-all
-    
+                <a class="flex items-center gap-2 bg-primary py-3.5 px-8  w-fit text-[#FFFFFF] rounded-xl active:scale-95 hover:bg-[#922818] transition-all
     max-[749px]:text-[13px] max-[460px]:text-[12px] max-[460px]:py-2.8 max-[460px]:px-6" href="#">Order now
                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <g clip-path="url(#clip0_22_379)">
@@ -547,7 +549,7 @@
 
                     <div class="bg-surface rounded-2xl border border-borders p-6">
 
-                        <svg width="345" height="20" viewBox="0 0 345 20" fill="none"
+                        <svg class="w-full max-w-[345px] h-auto" viewBox="0 0 345 20" fill="none"
                             xmlns="http://www.w3.org/2000/svg">
                             <g clip-path="url(#clip0_22_549)">
                                 <path
@@ -605,7 +607,7 @@
 
                     <div class="bg-surface rounded-2xl border border-borders p-6">
 
-                        <svg width="345" height="20" viewBox="0 0 345 20" fill="none"
+                        <svg class="w-full max-w-[345px] h-auto" viewBox="0 0 345 20" fill="none"
                             xmlns="http://www.w3.org/2000/svg">
                             <g clip-path="url(#clip0_22_549)">
                                 <path
@@ -665,7 +667,7 @@
 
                     <div class="bg-surface rounded-2xl border border-borders p-6">
 
-                        <svg width="345" height="20" viewBox="0 0 345 20" fill="none"
+                        <svg class="w-full max-w-[345px] h-auto" viewBox="0 0 345 20" fill="none"
                             xmlns="http://www.w3.org/2000/svg">
                             <g clip-path="url(#clip0_22_549)">
                                 <path
@@ -730,8 +732,77 @@
 
             </div>
         </section>
-    </main>
 
+    </main>
+    <footer class="bg-surface animate-up">
+        <div class="container py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 ">
+                <div>
+                    <a href="#"
+                        class="inline-block max-sm:text-lg font-primary font-semibold text-2xl cursor-pointer active:scale-95 transition-all text-text-primary">
+                        Bizza <span class="text-primary">vs</span> Burger</a>
+
+                    <p class="font-normal text-text-secondary text-sm pt-2">Warm village kitchen serving stone-baked
+                        pizza
+                        and
+                        seared burgers. Cash on delivery.</p>
+
+                </div>
+                <div>
+                    <h2 class="font-semibold text-text-primary text-base">Hours & Contact</h2>
+                    <p class="font-normal text-sm text-text-secondary pt-2">Daily: 11:00 AM – 11:30 PM</p>
+                    <p class="font-normal text-sm text-text-secondary pt-2">Phone: +1 (555) 234-8910</p>
+                    <a href="#" class="font-medium text-sm pt-5 inline-block text-primary">WhatsApp & Directions</a>
+
+                </div>
+
+                <div>
+                    <h3 class="font-semibold text-base text-text-primary">Follow & Language</h3>
+                    <div class="flex items-center gap-2 pt-2">
+                        <button class="headfootbut"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M5.83335 1.66675H14.1667C16.4663 1.66675 18.3334 3.53377 18.3334 5.83341V14.1667C18.3334 16.4664 16.4663 18.3334 14.1667 18.3334H5.83335C3.53371 18.3334 1.66669 16.4664 1.66669 14.1667V5.83341C1.66669 3.53377 3.53371 1.66675 5.83335 1.66675Z"
+                                    stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#1F1B18" />
+                                <path
+                                    d="M6.66669 10.0001C6.66669 11.8398 8.1603 13.3334 10 13.3334C11.8397 13.3334 13.3334 11.8398 13.3334 10.0001C13.3334 8.16036 11.8397 6.66675 10 6.66675C8.1603 6.66675 6.66669 8.16036 6.66669 10.0001Z"
+                                    stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#1F1B18" />
+                                <path
+                                    d="M14.1667 5.41667C14.1667 5.64663 14.3534 5.83333 14.5834 5.83333C14.8133 5.83333 15 5.64663 15 5.41667C15 5.1867 14.8133 5 14.5834 5C14.3534 5 14.1667 5.1867 14.1667 5.41667Z"
+                                    stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#1F1B18" />
+                            </svg>
+                        </button>
+                        <button class="headfootbut"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15 1.66675H12.5C10.2003 1.66675 8.33331 3.53377 8.33331 5.83341V8.33341H5.83331V11.6667H8.33331V18.3334H11.6666V11.6667H14.1666L15 8.33341H11.6666V5.83341C11.6666 5.37318 12.0397 5.00008 12.5 5.00008H15V1.66675Z"
+                                    stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#1F1B18" />
+                            </svg>
+                        </button>
+
+                        <button class="headfootbut"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M7.50002 9.99992C5.6603 9.99992 4.16669 11.4935 4.16669 13.3333C4.16669 15.173 5.6603 16.6666 7.50002 16.6666C9.33974 16.6666 10.8334 15.173 10.8334 13.3333V3.33325C10.8334 5.63444 12.6988 7.49992 15 7.49992"
+                                    stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke="#1F1B18" />
+                            </svg>
+                        </button>
+
+                        <button class="headfootbut">EN / العربية</button>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+    </footer>
 
 </body>
 
